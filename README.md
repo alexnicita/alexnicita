@@ -50,8 +50,8 @@ i’m always curious how people run their software factories. <a href="mailto:al
 
 ## research
 
-- **<a href="https://doi.org/10.7916/wxey-cr42" target="_blank" rel="noopener noreferrer">privus</a>** · census privacy system · master’s thesis
-- **<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=SJrJCAUAAAAJ&amp;citation_for_view=SJrJCAUAAAAJ:u5HHmVD_uO8C" target="_blank" rel="noopener noreferrer">auc2hain</a>** · gage mpc · google scholar
+- **<a href="https://doi.org/10.7916/wxey-cr42" target="_blank" rel="noopener noreferrer">privus</a>** · census privacy system
+- **<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=SJrJCAUAAAAJ&amp;citation_for_view=SJrJCAUAAAAJ:u5HHmVD_uO8C" target="_blank" rel="noopener noreferrer">auc2hain</a>** · gage mpc
 
 ## contact
 
