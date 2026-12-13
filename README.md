@@ -4,10 +4,10 @@ i build products, invest in startups, consult, and write
 
 ## products
 
-- **<a href="https://vocaware.com/" target="_blank" rel="noopener noreferrer">vocaware</a>** · an ai receptionist that learns from your website
-- **<a href="https://chrade.com/" target="_blank" rel="noopener noreferrer">chrade</a>** · financial research with citations to sec filings
-- **<a href="https://constantcoder.ai/" target="_blank" rel="noopener noreferrer">constantcoder</a>** · coding agents that turn github tasks into tested pull requests
-- **<a href="https://www.cotillion.ai/" target="_blank" rel="noopener noreferrer">cotillion</a>** · ai interviews with follow-up questions and evidence for each score
+- **<a href="https://vocaware.com/" target="_blank" rel="noopener noreferrer">vocaware</a>** · 24/7 ai receptionist
+- **<a href="https://chrade.com/" target="_blank" rel="noopener noreferrer">chrade</a>** · ai chat for trading research
+- **<a href="https://constantcoder.ai/" target="_blank" rel="noopener noreferrer">constantcoder</a>** · coding agents that never stop
+- **<a href="https://www.cotillion.ai/" target="_blank" rel="noopener noreferrer">cotillion</a>** · ai interview infra
 
 <a href="https://products.seaportand.co/" target="_blank" rel="noopener noreferrer">+more...</a>
 
