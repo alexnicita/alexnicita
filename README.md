@@ -4,25 +4,25 @@ i build products, invest in startups, consult, and write
 
 ## products
 
-- **<a href="https://vocaware.com/" target="_blank" rel="noopener noreferrer">vocaware</a>** --- an ai receptionist that learns from your website
-- **<a href="https://chrade.com/" target="_blank" rel="noopener noreferrer">chrade</a>** --- financial research with citations to sec filings
-- **<a href="https://constantcoder.ai/" target="_blank" rel="noopener noreferrer">constantcoder</a>** --- coding agents that turn github tasks into tested pull requests
-- **<a href="https://www.cotillion.ai/" target="_blank" rel="noopener noreferrer">cotillion</a>** --- ai interviews with follow-up questions and evidence for each score
+- **<a href="https://vocaware.com/" target="_blank" rel="noopener noreferrer">vocaware</a>** · an ai receptionist that learns from your website
+- **<a href="https://chrade.com/" target="_blank" rel="noopener noreferrer">chrade</a>** · financial research with citations to sec filings
+- **<a href="https://constantcoder.ai/" target="_blank" rel="noopener noreferrer">constantcoder</a>** · coding agents that turn github tasks into tested pull requests
+- **<a href="https://www.cotillion.ai/" target="_blank" rel="noopener noreferrer">cotillion</a>** · ai interviews with follow-up questions and evidence for each score
 
 <a href="https://products.seaportand.co/" target="_blank" rel="noopener noreferrer">+more...</a>
 
 ## open source
 
-- **<a href="https://github.com/alexnicita/captain" target="_blank" rel="noopener noreferrer">captain</a>** --- time limits, permissions, and replayable logs for coding agents
-- **<a href="https://github.com/alexnicita/labrador" target="_blank" rel="noopener noreferrer">labrador</a>** --- a multiplayer workspace for ai agents
-- **<a href="https://github.com/alexnicita/llmocal" target="_blank" rel="noopener noreferrer">llmocal</a>** --- a chat client for local language models
-- **<a href="https://github.com/alexnicita/archmap" target="_blank" rel="noopener noreferrer">archmap</a>** --- architecture diagrams from source code
-- **<a href="https://github.com/alexnicita/dotcom" target="_blank" rel="noopener noreferrer">dotcom</a>** --- a rust toolkit for finding and monitoring domain names
-- **<a href="https://github.com/alexnicita/scoutshonor" target="_blank" rel="noopener noreferrer">scoutshonor</a>** --- candidate matching and outreach for recruiting teams
-- **<a href="https://github.com/alexnicita/free.ai" target="_blank" rel="noopener noreferrer">free.ai</a>** --- contextual ads for llm responses
-- **<a href="https://github.com/alexnicita/rust-cli-template" target="_blank" rel="noopener noreferrer">rust-cli-template</a>** --- a starter kit for command-line tools in rust
-- **<a href="https://github.com/alexnicita/react-native-screen-capture-logo" target="_blank" rel="noopener noreferrer">react-native-screen-capture-logo</a>** --- watermarks for react native screen recordings
-- **<a href="https://github.com/alexnicita/shadcnicita" target="_blank" rel="noopener noreferrer">shadcnicita</a>** --- my personal site built with shadcn/ui
+- **<a href="https://github.com/alexnicita/captain" target="_blank" rel="noopener noreferrer">captain</a>** · time limits, permissions, and replayable logs for coding agents
+- **<a href="https://github.com/alexnicita/labrador" target="_blank" rel="noopener noreferrer">labrador</a>** · a multiplayer workspace for ai agents
+- **<a href="https://github.com/alexnicita/llmocal" target="_blank" rel="noopener noreferrer">llmocal</a>** · a chat client for local language models
+- **<a href="https://github.com/alexnicita/archmap" target="_blank" rel="noopener noreferrer">archmap</a>** · architecture diagrams from source code
+- **<a href="https://github.com/alexnicita/dotcom" target="_blank" rel="noopener noreferrer">dotcom</a>** · a rust toolkit for finding and monitoring domain names
+- **<a href="https://github.com/alexnicita/scoutshonor" target="_blank" rel="noopener noreferrer">scoutshonor</a>** · candidate matching and outreach for recruiting teams
+- **<a href="https://github.com/alexnicita/free.ai" target="_blank" rel="noopener noreferrer">free.ai</a>** · contextual ads for llm responses
+- **<a href="https://github.com/alexnicita/rust-cli-template" target="_blank" rel="noopener noreferrer">rust-cli-template</a>** · a starter kit for command-line tools in rust
+- **<a href="https://github.com/alexnicita/react-native-screen-capture-logo" target="_blank" rel="noopener noreferrer">react-native-screen-capture-logo</a>** · watermarks for react native screen recordings
+- **<a href="https://github.com/alexnicita/shadcnicita" target="_blank" rel="noopener noreferrer">shadcnicita</a>** · my personal site built with shadcn/ui
 
 <details>
 <summary>repository stats</summary>
@@ -46,13 +46,9 @@ i build products, invest in startups, consult, and write
 
 interested in autonomous agents, financial markets, and the future of software.
 
-previously led development of <a href="https://github.com/Polymarket/agents" target="_blank" rel="noopener noreferrer">polymarket/agents</a>. <a href="https://github.com/Polymarket/agents/stargazers" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FPolymarket%2Fagents&amp;query=%24.stargazers_count&amp;label=stars&amp;logo=github&amp;style=flat&amp;labelColor=24292f&amp;color=1f6feb" alt="agents stars" height="20"></a> <a href="https://github.com/Polymarket/agents/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FPolymarket%2Fagents&amp;query=%24.forks_count&amp;label=forks&amp;logo=github&amp;style=flat&amp;labelColor=24292f&amp;color=1f6feb" alt="agents forks" height="20"></a>
+i helped build <a href="https://github.com/Polymarket/agents" target="_blank" rel="noopener noreferrer">polymarket/agents</a>. <a href="https://github.com/Polymarket/agents/stargazers" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FPolymarket%2Fagents&amp;query=%24.stargazers_count&amp;label=stars&amp;logo=github&amp;style=flat&amp;labelColor=24292f&amp;color=1f6feb" alt="agents stars" height="20"></a> <a href="https://github.com/Polymarket/agents/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FPolymarket%2Fagents&amp;query=%24.forks_count&amp;label=forks&amp;logo=github&amp;style=flat&amp;labelColor=24292f&amp;color=1f6feb" alt="agents forks" height="20"></a>
 
-i rewrote profound’s frontend when it was a three-person startup. it later <a href="https://www.tryprofound.com/newsroom/profound-raises-usd180m-series-d-at-usd1-8b-valuation-to-build-the-ai-platform-for-marketing-teams" target="_blank" rel="noopener noreferrer">raised $180m at a $1.8b valuation</a>.
-
-through <a href="https://seaportand.co/" target="_blank" rel="noopener noreferrer">seaport &amp; co.</a>, i’ve also worked with whop, anchorage digital, and surge.
-
-i led engineering at soma capital, built software at apple and nasa jpl, and collaborated with teams at ibm research and <a href="https://www.cs.columbia.edu/crypto/members.2018.html" target="_blank" rel="noopener noreferrer">columbia’s cryptography lab</a>.
+i’ve also worked with teams at profound, whop, anchorage digital, surge, soma capital, apple, ibm research, nasa jpl, and <a href="https://www.cs.columbia.edu/crypto/members.2018.html" target="_blank" rel="noopener noreferrer">columbia’s cryptography lab</a>.
 
 ### languages
 
