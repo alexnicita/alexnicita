@@ -56,16 +56,7 @@ i led engineering at soma capital, built software at apple and nasa jpl, and col
 
 ### languages
 
-<img src="https://img.shields.io/badge/typescript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="typescript" height="20">
-<img src="https://img.shields.io/badge/python-3776AB?style=flat&amp;logo=python&amp;logoColor=white" alt="python" height="20">
-<img src="https://img.shields.io/badge/rust-A44221?style=flat&amp;logo=rust&amp;logoColor=white" alt="rust" height="20">
-<img src="https://img.shields.io/badge/java-B45515?style=flat&amp;logo=openjdk&amp;logoColor=white" alt="java" height="20">
-<img src="https://img.shields.io/badge/go-007D9C?style=flat&amp;logo=go&amp;logoColor=white" alt="go" height="20">
-<img src="https://img.shields.io/badge/c%2B%2B-00599C?style=flat&amp;logo=cplusplus&amp;logoColor=white" alt="c++" height="20">
-<img src="https://img.shields.io/badge/c-495D73?style=flat&amp;logo=c&amp;logoColor=white" alt="c" height="20">
-<img src="https://img.shields.io/badge/haskell-5D4F85?style=flat&amp;logo=haskell&amp;logoColor=white" alt="haskell" height="20">
-<img src="https://img.shields.io/badge/solidity-3C3C3D?style=flat&amp;logo=solidity&amp;logoColor=white" alt="solidity" height="20">
-<img src="https://img.shields.io/badge/swift-C04123?style=flat&amp;logo=swift&amp;logoColor=white" alt="swift" height="20">
+<p><img src="https://img.shields.io/badge/typescript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="typescript" height="20"> <img src="https://img.shields.io/badge/python-3776AB?style=flat&amp;logo=python&amp;logoColor=white" alt="python" height="20"> <img src="https://img.shields.io/badge/rust-A44221?style=flat&amp;logo=rust&amp;logoColor=white" alt="rust" height="20"> <img src="https://img.shields.io/badge/java-B45515?style=flat&amp;logo=openjdk&amp;logoColor=white" alt="java" height="20"> <img src="https://img.shields.io/badge/go-007D9C?style=flat&amp;logo=go&amp;logoColor=white" alt="go" height="20"> <img src="https://img.shields.io/badge/c%2B%2B-00599C?style=flat&amp;logo=cplusplus&amp;logoColor=white" alt="c++" height="20"> <img src="https://img.shields.io/badge/c-495D73?style=flat&amp;logo=c&amp;logoColor=white" alt="c" height="20"> <img src="https://img.shields.io/badge/haskell-5D4F85?style=flat&amp;logo=haskell&amp;logoColor=white" alt="haskell" height="20"> <img src="https://img.shields.io/badge/solidity-3C3C3D?style=flat&amp;logo=solidity&amp;logoColor=white" alt="solidity" height="20"> <img src="https://img.shields.io/badge/swift-C04123?style=flat&amp;logo=swift&amp;logoColor=white" alt="swift" height="20"></p>
 
 ### elsewhere
 
