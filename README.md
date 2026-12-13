@@ -20,7 +20,7 @@ i build products, invest in startups, consult, and write
 - **<a href="https://github.com/alexnicita/scoutshonor" target="_blank" rel="noopener noreferrer">scoutshonor</a>** · ai recruiting
 - **<a href="https://github.com/alexnicita/free.ai" target="_blank" rel="noopener noreferrer">free.ai</a>** · ads for llms
 - **<a href="https://github.com/alexnicita/rust-cli-template" target="_blank" rel="noopener noreferrer">rust-cli-template</a>** · rust cli starter
-- **<a href="https://github.com/alexnicita/react-native-screen-capture-logo" target="_blank" rel="noopener noreferrer">react-native-screen-capture-logo</a>** · screen recording watermarks
+- **<a href="https://github.com/alexnicita/react-native-screen-capture-logo" target="_blank" rel="noopener noreferrer">react-native-screen-capture-logo</a>** · marketing watermarks
 - **<a href="https://github.com/alexnicita/shadcnicita" target="_blank" rel="noopener noreferrer">shadcnicita</a>** · personal site
 
 ## about
