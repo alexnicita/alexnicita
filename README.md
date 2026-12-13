@@ -40,7 +40,13 @@ i build products, invest in startups, consult, and write
   <img src="./assets/contributions.svg" width="100%" alt="GitHub contributions, January 1 to December 12. 7,500 in 2026 versus 609 in 2025, 12.3× as many contributions. The largest gains came in November and December.">
 </picture>
 
-i’m always curious how people run their software factories. <a href="mailto:alex@nicita.cc?subject=software%20factories" target="_blank" rel="noopener noreferrer">write to me about yours</a>.
+i’m always curious how people run their software factories. <a href="mailto:alex@nicita.cc?subject=software%20factories" target="_blank" rel="noopener noreferrer">write to me about yours</a>
+
+### writing
+
+- <a href="https://nicita.cc/blog/n-dimensional-machines" target="_blank" rel="noopener noreferrer">N-Dimensional Machines</a>
+- <a href="https://nicita.cc/blog/knowledge-work-after-superintelligent-ai" target="_blank" rel="noopener noreferrer">Knowledge Work After Superintelligent AI</a>
+- <a href="https://nicita.cc/blog/antonym-of-the-market" target="_blank" rel="noopener noreferrer">Antonym of the Market</a>
 
 ### contact
 
