@@ -42,17 +42,17 @@ i build products, invest in startups, consult, and write
 
 i’m always curious how people run their software factories. <a href="mailto:alex@nicita.cc?subject=software%20factories" target="_blank" rel="noopener noreferrer">write to me about yours</a>
 
-### writing
+## writing
 
 - <a href="https://nicita.cc/blog/n-dimensional-machines" target="_blank" rel="noopener noreferrer">N-Dimensional Machines</a>
 - <a href="https://nicita.cc/blog/knowledge-work-after-superintelligent-ai" target="_blank" rel="noopener noreferrer">Knowledge Work After Superintelligent AI</a>
 - <a href="https://nicita.cc/blog/antonym-of-the-market" target="_blank" rel="noopener noreferrer">Antonym of the Market</a>
 
-### research
+## research
 
 - **<a href="https://doi.org/10.7916/wxey-cr42" target="_blank" rel="noopener noreferrer">privus</a>** · census privacy system · master’s thesis
 - **<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=SJrJCAUAAAAJ&amp;citation_for_view=SJrJCAUAAAAJ:u5HHmVD_uO8C" target="_blank" rel="noopener noreferrer">auc2hain</a>** · gage mpc · google scholar
 
-### contact
+## contact
 
 <a href="https://nicita.cc" target="_blank" rel="noopener noreferrer">nicita.cc</a> · <a href="https://x.com/NicitaAlex" target="_blank" rel="noopener noreferrer">x</a> · <a href="https://www.linkedin.com/in/alexander-nicita/" target="_blank" rel="noopener noreferrer">linkedin</a> · <a href="mailto:alex@nicita.cc" target="_blank" rel="noopener noreferrer">email</a>
