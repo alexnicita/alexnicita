@@ -46,9 +46,13 @@ i build products, invest in startups, consult, and write
 
 interested in autonomous agents, financial markets, and the future of software.
 
-i helped build <a href="https://github.com/Polymarket/agents" target="_blank" rel="noopener noreferrer">polymarket/agents</a>. <a href="https://github.com/Polymarket/agents/stargazers" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FPolymarket%2Fagents&amp;query=%24.stargazers_count&amp;label=stars&amp;logo=github&amp;style=flat&amp;labelColor=24292f&amp;color=1f6feb" alt="agents stars" height="20"></a> <a href="https://github.com/Polymarket/agents/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FPolymarket%2Fagents&amp;query=%24.forks_count&amp;label=forks&amp;logo=github&amp;style=flat&amp;labelColor=24292f&amp;color=1f6feb" alt="agents forks" height="20"></a>
+i’ve consulted for surge ai, prime intellect, polymarket, whop, profound, and many more.
 
-i’ve also worked with teams at profound, whop, anchorage digital, surge, soma capital, apple, ibm research, nasa jpl, and <a href="https://www.cs.columbia.edu/crypto/members.2018.html" target="_blank" rel="noopener noreferrer">columbia’s cryptography lab</a>.
+<a href="https://github.com/Polymarket/agents" target="_blank" rel="noopener noreferrer">polymarket/agents</a> <a href="https://github.com/Polymarket/agents/stargazers" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FPolymarket%2Fagents&amp;query=%24.stargazers_count&amp;label=stars&amp;logo=github&amp;style=flat&amp;labelColor=24292f&amp;color=1f6feb" alt="agents stars" height="20"></a> <a href="https://github.com/Polymarket/agents/forks" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FPolymarket%2Fagents&amp;query=%24.forks_count&amp;label=forks&amp;logo=github&amp;style=flat&amp;labelColor=24292f&amp;color=1f6feb" alt="agents forks" height="20"></a>
+
+i was head of engineering at soma capital and a startup founder before that.
+
+earlier, i worked at ibm research hq, nasa, and apple.
 
 ### languages
 
