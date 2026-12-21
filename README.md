@@ -12,6 +12,7 @@ i build products, invest in startups, consult, and write
 
 ## open source
 
+- **<a href="https://github.com/alexnicita/atlas" target="_blank" rel="noopener noreferrer">atlas</a>** · network visualizer
 - **<a href="https://github.com/alexnicita/captain" target="_blank" rel="noopener noreferrer">captain</a>** · coding agent harness
 - **<a href="https://github.com/alexnicita/labrador" target="_blank" rel="noopener noreferrer">labrador</a>** · multiplayer agent workspace
 - **<a href="https://github.com/alexnicita/llmocal" target="_blank" rel="noopener noreferrer">llmocal</a>** · local llm chat
