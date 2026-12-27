@@ -12,12 +12,12 @@ i build products, invest in startups, consult, and write
 
 ## open source
 
-- **<a href="https://github.com/alexnicita/blinter" target="_blank" rel="noopener noreferrer">blinter</a>** · rust linter written in blood
 - **<a href="https://github.com/alexnicita/atlas" target="_blank" rel="noopener noreferrer">atlas</a>** · network visualizer
 - **<a href="https://github.com/alexnicita/captain" target="_blank" rel="noopener noreferrer">captain</a>** · coding agent harness
 - **<a href="https://github.com/alexnicita/labrador" target="_blank" rel="noopener noreferrer">labrador</a>** · multiplayer agent workspace
 - **<a href="https://github.com/alexnicita/llmocal" target="_blank" rel="noopener noreferrer">llmocal</a>** · local llm chat
 - **<a href="https://github.com/alexnicita/archmap" target="_blank" rel="noopener noreferrer">archmap</a>** · code to architecture diagrams
+- **<a href="https://github.com/alexnicita/blinter" target="_blank" rel="noopener noreferrer">blinter</a>** · rust linter written in blood
 - **<a href="https://github.com/alexnicita/dotcom" target="_blank" rel="noopener noreferrer">dotcom</a>** · domain search & monitoring
 - **<a href="https://github.com/alexnicita/scoutshonor" target="_blank" rel="noopener noreferrer">scoutshonor</a>** · ai recruiting
 - **<a href="https://github.com/alexnicita/free.ai" target="_blank" rel="noopener noreferrer">free.ai</a>** · ads for llms
