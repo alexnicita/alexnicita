@@ -12,6 +12,7 @@ i build products, invest in startups, consult, and write
 
 ## open source
 
+- **<a href="https://github.com/alexnicita/blinter" target="_blank" rel="noopener noreferrer">blinter</a>** · rust linter written in blood
 - **<a href="https://github.com/alexnicita/atlas" target="_blank" rel="noopener noreferrer">atlas</a>** · network visualizer
 - **<a href="https://github.com/alexnicita/captain" target="_blank" rel="noopener noreferrer">captain</a>** · coding agent harness
 - **<a href="https://github.com/alexnicita/labrador" target="_blank" rel="noopener noreferrer">labrador</a>** · multiplayer agent workspace
