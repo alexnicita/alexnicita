@@ -39,7 +39,7 @@ i build products, invest in startups, consult, and write
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg">
-  <img src="./assets/contributions.svg" width="100%" alt="GitHub contributions, January 1 to December 12. 7,500 in 2026 versus 609 in 2025, 12.3× as many contributions. The largest gains came in November and December.">
+  <img src="./assets/contributions.svg" width="100%" alt="GitHub contributions, January 1 to December 31. 13,282 in 2026 versus 624 in 2025, 21.3× as many contributions. The largest gains came in November and December.">
 </picture>
 
 i’m always curious how people run their software factories. <a href="mailto:alex@nicita.cc?subject=software%20factories" target="_blank" rel="noopener noreferrer">write to me about yours</a>
